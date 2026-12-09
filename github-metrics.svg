@@ -43,7 +43,7 @@
                                     <rect class="day" x="150" y="0" width="11" height="11" fill="#216e39" rx="2" ry="2"/>
                                     <rect class="day" x="165" y="0" width="11" height="11" fill="#40c463" rx="2" ry="2"/>
                                     <rect class="day" x="180" y="0" width="11" height="11" fill="#9be9a8" rx="2" ry="2"/>
-                                    <rect class="day" x="195" y="0" width="11" height="11" fill="#9be9a8" rx="2" ry="2"/>
+                                    <rect class="day" x="195" y="0" width="11" height="11" fill="#40c463" rx="2" ry="2"/>
                                 </g>
                             </svg>
                         </div>
@@ -219,14 +219,14 @@
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="336.504923049976" height="8" fill="#222c37"/>
-                    <rect mask="url(#languages-bar)" x="336.504923049976" y="0" width="70.16653901245914" height="8" fill="#3178c6"/>
-                    <rect mask="url(#languages-bar)" x="406.6714620624352" y="0" width="16.33793951009397" height="8" fill="#f1e05a"/>
-                    <rect mask="url(#languages-bar)" x="423.00940157252916" y="0" width="12.171345313826022" height="8" fill="#aace60"/>
-                    <rect mask="url(#languages-bar)" x="435.18074688635517" y="0" width="11.234136168898928" height="8" fill="#7355dd"/>
-                    <rect mask="url(#languages-bar)" x="446.4148830552541" y="0" width="7.284013764134511" height="8" fill="#f34b7d"/>
-                    <rect mask="url(#languages-bar)" x="453.6988968193886" y="0" width="3.2606522799187436" height="8" fill="#663399"/>
-                    <rect mask="url(#languages-bar)" x="456.95954909930737" y="0" width="3.0404509006926848" height="8" fill="#555555"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="336.4954729895191" height="8" fill="#222c37"/>
+                    <rect mask="url(#languages-bar)" x="336.4954729895191" y="0" width="70.16456852706561" height="8" fill="#3178c6"/>
+                    <rect mask="url(#languages-bar)" x="406.6600415165847" y="0" width="16.350398862117913" height="8" fill="#f1e05a"/>
+                    <rect mask="url(#languages-bar)" x="423.01044037870264" y="0" width="12.171003506199508" height="8" fill="#aace60"/>
+                    <rect mask="url(#languages-bar)" x="435.18144388490214" y="0" width="11.233820680896507" height="8" fill="#7355dd"/>
+                    <rect mask="url(#languages-bar)" x="446.4152645657987" y="0" width="7.283809207333926" height="8" fill="#f34b7d"/>
+                    <rect mask="url(#languages-bar)" x="453.6990737731326" y="0" width="3.260560711091474" height="8" fill="#663399"/>
+                    <rect mask="url(#languages-bar)" x="456.95963448422407" y="0" width="3.0403655157759726" height="8" fill="#555555"/>
                 </svg>
                 <div class="field center horizontal-wrap fill-width">
                     <div class="field center no-wrap language">
@@ -2602,7 +2602,7 @@
                                 <div class="title">
                                     <span class="prefix">Master</span>
                                     developer
-                                    <span class="gh">ranked 131k out of 261m users</span>
+                                    <span class="gh">ranked 131k out of 263m users</span>
                                     <div class="value-wrapper">
                                         <div class="value">151</div>
                                     </div>
@@ -2891,7 +2891,7 @@
             </section>
             <footer>
                 <span>These metrics include private contributions</span>
-                <span>Last updated 9 Dec 2026, 00:08:58 (timezone America/New_York) with gh-metrics/metrics@3.35.0-beta</span>
+                <span>Last updated 9 Dec 2026, 01:14:33 (timezone America/New_York) with gh-metrics/metrics@3.35.0-beta</span>
             </footer>
         </div>
         <div xmlns="http://www.w3.org/1999/xhtml" id="metrics-end"></div>
